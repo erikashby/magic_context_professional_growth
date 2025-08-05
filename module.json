@@ -1,0 +1,52 @@
+{
+  "module": {
+    "id": "job-development-v1",
+    "name": "Job Development & Career Management",
+    "version": "1.0.0",
+    "description": "Comprehensive job search and career advancement module with resume management, application tracking, and professional networking",
+    "created": "2025-08-05",
+    "updated": "2025-08-05",
+    "author": "AI Context Service",
+    "based_on": "Strategic job search and career development best practices"
+  },
+  "structure": {
+    "AI_instructions": "Career coaching guidance with job search optimization strategies",
+    "user-preferences": "Career goals, target roles, preferences, and coaching style",
+    "resume-management": "Multiple resume versions, achievements, and portfolio management",
+    "strengths-portfolio": "Core competencies, skills, and success stories",
+    "job-applications": "Application tracking, deadlines, and follow-up management",
+    "professional-network": "Contact management, networking, and relationship building",
+    "company-research": "Target companies, market intelligence, and opportunity tracking",
+    "interview-preparation": "Interview prep, negotiation strategies, and offer management"
+  },
+  "features": [
+    "Multiple resume versions for different roles/industries",
+    "Achievement bank with quantified impact statements",
+    "Job application tracking with status and follow-up reminders",
+    "Professional network management with interaction history",
+    "Company research profiles and market intelligence",
+    "Interview preparation with personalized question banks",
+    "Salary negotiation research and strategy planning",
+    "Skills matrix with proficiency levels and evidence",
+    "Success story library with STAR method formatting",
+    "ATS-friendly resume optimization suggestions",
+    "Cover letter template management",
+    "Professional networking strategy and follow-up automation"
+  ],
+  "target_users": [
+    "Active job seekers looking for new opportunities",
+    "Career changers transitioning between industries",
+    "Recent graduates entering the job market",
+    "Professionals seeking career advancement",
+    "Freelancers looking to transition to full-time roles",
+    "Anyone looking to optimize their job search process"
+  ],
+  "search_framework": {
+    "S": "Strengths - Core competencies, skills, and value propositions",
+    "E": "Experience - Resume management, achievements, and career history",
+    "A": "Applications - Job tracking, application management, and follow-up",
+    "R": "Relationships - Professional network and industry connections",
+    "C": "Companies - Target companies, research, and opportunity tracking",
+    "H": "Hiring - Interview prep, salary negotiation, and offer management"
+  }
+}
